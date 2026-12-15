@@ -6,14 +6,14 @@
 <title>Natal que Vende — 30 receitas natalinas e manual de vendas | R$ 19,90</title>
 <meta name="description" content="Kit digital com o Manual de Vendas Natalinas (PDF, 30 páginas) e o Livro de 30 Receitas Natalinas. Escolha o que produzir, defina preços, divulgue e organize encomendas. Pagamento único de R$ 19,90.">
 <meta name="theme-color" content="#21050D">
-<link rel="canonical" href="https://pytter107-prog.github.io/natal-que-vende/">
+<link rel="canonical" href="https://volksaas.github.io/NatalqueVende/">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="pt_BR">
 <meta property="og:site_name" content="Natal que Vende">
 <meta property="og:title" content="Natal que Vende — transforme suas receitas em oportunidades neste Natal">
 <meta property="og:description" content="Manual de Vendas Natalinas + Livro de 30 Receitas Natalinas. R$ 19,90, pagamento único.">
-<meta property="og:url" content="https://pytter107-prog.github.io/natal-que-vende/">
-<meta property="og:image" content="https://pytter107-prog.github.io/natal-que-vende/assets/img/og.jpg">
+<meta property="og:url" content="https://volksaas.github.io/NatalqueVende/">
+<meta property="og:image" content="https://volksaas.github.io/NatalqueVende/assets/img/og.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="Logo Natal que Vende com as capas do manual e do livro de receitas">
@@ -23,7 +23,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"Product","name":"Natal que Vende — Kit Digital de Vendas Natalinas","description":"Manual de Vendas Natalinas (PDF, 30 páginas) e Livro de 30 Receitas Natalinas para quem quer vender doces no Natal.","brand":{"@type":"Brand","name":"Natal que Vende"},"image":"https://pytter107-prog.github.io/natal-que-vende/assets/img/og.jpg","offers":{"@type":"Offer","price":"19.90","priceCurrency":"BRL","availability":"https://schema.org/InStock","url":"https://pytter107-prog.github.io/natal-que-vende/"}}
+{"@context":"https://schema.org","@type":"Product","name":"Natal que Vende — Kit Digital de Vendas Natalinas","description":"Manual de Vendas Natalinas (PDF, 30 páginas) e Livro de 30 Receitas Natalinas para quem quer vender doces no Natal.","brand":{"@type":"Brand","name":"Natal que Vende"},"image":"https://volksaas.github.io/NatalqueVende/assets/img/og.jpg","offers":{"@type":"Offer","price":"19.90","priceCurrency":"BRL","availability":"https://schema.org/InStock","url":"https://volksaas.github.io/NatalqueVende/"}}
 </script>
 
 <!-- Meta Pixel Code (preservado do arquivo original: uma única inicialização) -->
@@ -498,6 +498,9 @@ footer p+p{margin-top:8px}
   .rv{opacity:1;transform:none}
   html{scroll-behavior:auto}
 }
+
+/* Mobile: reserve space for the rotated covers. */
+.hero .hero-copy .showcase.mobile-only{height:clamp(290px,83vw,460px);margin-top:28px;flex-shrink:0;}
 </style>
 </head>
 <body class="no-js">
@@ -859,12 +862,12 @@ const CONFIG = {
 
   // Páginas REAIS do livro de receitas (galeria em carrossel infinito). Arquivos em assets/receitas/
   previewPages: [
-    { src:"assets/receitas/receita-03-chocotone-trufado.webp",  w:1200, h:1800, caption:"Receita 03: Chocotone Trufado de Chocolate",   alt:"Página da receita Chocotone Trufado de Chocolate, com ingredientes, modo de preparo, conservação, sugestão de embalagem, custo e preço" },
-    { src:"assets/receitas/receita-07-brigadeiro-gourmet.webp", w:1200, h:1800, caption:"Receita 07: Brigadeiro Gourmet Natalino",      alt:"Página da receita 07, Brigadeiro Gourmet Natalino, com ingredientes, modo de preparo, rendimento, conservação, embalagem, precificação e divulgação" },
-    { src:"assets/receitas/receita-15-brownie-arvore.webp",     w:1200, h:1800, caption:"Receita 15: Brownie de Árvore de Natal",       alt:"Página da receita 15, Brownie de Árvore de Natal, com ingredientes, modo de preparo, forno, rendimento, conservação, embalagem e exemplo de precificação" },
-    { src:"assets/receitas/receita-17-biscoitos-glace.webp",    w:1200, h:1800, caption:"Receita 17: Biscoitos Decorados com Glacê",    alt:"Página da receita 17, Biscoitos Decorados com Glacê, com ingredientes, modo de preparo, conservação, embalagem, precificação e dica de divulgação" },
-    { src:"assets/receitas/receita-22-bombom-morango.webp",     w:1200, h:1800, caption:"Receita 22: Bombom de Morango na Travessa",    alt:"Página da receita 22, Bombom de Morango na Travessa, com ingredientes, modo de preparo, conservação, embalagem, precificação e divulgação" },
-    { src:"assets/receitas/receita-29-guirlanda-brownie.webp",  w:1200, h:1313, caption:"Receita 29: Guirlanda de Brownie",             alt:"Página da receita 29, Guirlanda de Brownie, com ingredientes, modo de preparo, cobertura, conservação, embalagem, precificação e dica comercial" }
+    { src:"receita-03-chocotone-trufado.webp",  w:1200, h:1800, caption:"Receita 03: Chocotone Trufado de Chocolate",   alt:"Página da receita Chocotone Trufado de Chocolate, com ingredientes, modo de preparo, conservação, sugestão de embalagem, custo e preço" },
+    { src:"receita-07-brigadeiro-gourmet.webp", w:1200, h:1800, caption:"Receita 07: Brigadeiro Gourmet Natalino",      alt:"Página da receita 07, Brigadeiro Gourmet Natalino, com ingredientes, modo de preparo, rendimento, conservação, embalagem, precificação e divulgação" },
+    { src:"receita-15-brownie-arvore.webp",     w:1200, h:1800, caption:"Receita 15: Brownie de Árvore de Natal",       alt:"Página da receita 15, Brownie de Árvore de Natal, com ingredientes, modo de preparo, forno, rendimento, conservação, embalagem e exemplo de precificação" },
+    { src:"receita-17-biscoitos-glace.webp",    w:1200, h:1800, caption:"Receita 17: Biscoitos Decorados com Glacê",    alt:"Página da receita 17, Biscoitos Decorados com Glacê, com ingredientes, modo de preparo, conservação, embalagem, precificação e dica de divulgação" },
+    { src:"receita-22-bombom-morango.webp",     w:1200, h:1800, caption:"Receita 22: Bombom de Morango na Travessa",    alt:"Página da receita 22, Bombom de Morango na Travessa, com ingredientes, modo de preparo, conservação, embalagem, precificação e divulgação" },
+    { src:"receita-29-guirlanda-brownie.webp",  w:1200, h:1313, caption:"Receita 29: Guirlanda de Brownie",             alt:"Página da receita 29, Guirlanda de Brownie, com ingredientes, modo de preparo, cobertura, conservação, embalagem, precificação e dica comercial" }
   ],
   carousel: { speed: 30, resumeDelay: 5000, hoverResumeDelay: 1200 },   // px/s; retomada após soltar; retomada após o mouse sair
 
